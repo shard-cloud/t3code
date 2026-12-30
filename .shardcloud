@@ -1,0 +1,6 @@
+DISPLAY_NAME=T3 Code
+DESCRIPTION=Run Claude Code, Codex and other coding agents in the cloud with your own subscription, and control them from any browser or phone.
+MEMORY=2048
+VERSION=24.15.0
+LANGUAGE=node
+CUSTOM_COMMAND=sh install.sh && sh start.sh
